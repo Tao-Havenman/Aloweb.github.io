@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué es el Hosting Web?</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        
+        header {
+            background-color: #232f3e;
+            color: white;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+        }
+        
+        nav ul li {
+            margin-left: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .hero {
+            background-color: #f5f5f5;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #232f3e;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #ff9900;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        section:nth-child(even) {
+            background-color: #f5f5f5;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #232f3e;
+            text-align: center;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #e1e1e1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card h3 {
+            margin-bottom: 15px;
+            color: #232f3e;
+        }
+        
+        .hosting-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .hosting-type {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .hosting-type h3 {
+            margin-bottom: 15px;
+            color: #232f3e;
+        }
+        
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .benefit {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .benefit-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+            color: #ff9900;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #232f3e;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: flex-end;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">AWS</div>
+            <nav>
+                <ul>
+                    <li><a href="#que-es">¿Qué es?</a></li>
+                    <li><a href="#tipos">Tipos</a></li>
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#servicios">Servicios AWS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <h1>¿Qué es el Hosting Web?</h1>
+            <p>El hosting web es un servicio que permite a organizaciones e individuos publicar un sitio web o aplicación web en Internet. Un proveedor de hosting web es una empresa que proporciona las tecnologías y servicios necesarios para que el sitio web o la aplicación web sea visible en Internet.</p>
+            <a href="#que-es" class="btn">Aprender más</a>
+        </div>
+    </section>
+    <section id="que-es">
+        <div class="container">
+            <h2>¿Qué es el Hosting Web?</h2>
+            <div class="content-grid">
+                <div class="card">
+                    <img src="server.jpg" alt="Servidores web" />
+                    <div class="card-content">
+                        <h3>Almacenamiento en servidores</h3>
+                        <p>Los sitios web están alojados o almacenados en computadoras especiales llamadas servidores. Cuando los usuarios de Internet quieren ver su sitio web, todo lo que necesitan hacer es escribir su dirección de sitio web o dominio en su navegador.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="hosting.jpg" alt="Proveedores de hosting" />
+                    <div class="card-content">
+                        <h3>Proveedores de hosting</h3>
+                        <p>Si no fuera por los proveedores de hosting, los individuos y las organizaciones tendrían que invertir en su propia infraestructura de servidores web, lo que sería extremadamente costoso e ineficiente.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="sitio.jpg" alt="Sitios web en Internet" />
+                    <div class="card-content">
+                        <h3>Acceso global</h3>
+                        <p>El proveedor de hosting garantiza que su sitio web esté disponible para los usuarios en todo momento y desde cualquier lugar del mundo, proporcionando la infraestructura necesaria para mantenerlo en línea.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="tipos">
+        <div class="container">
+            <h2>Tipos de Hosting Web</h2>
+            <div class="hosting-types">
+                <div class="hosting-type">
+                    <h3>Hosting Compartido</h3>
+                    <p>Varios sitios web comparten un mismo servidor y sus recursos. Es la opción más económica pero con recursos limitados.</p>
+                </div>
+                <div class="hosting-type">
+                    <h3>Servidores Virtuales Privados (VPS)</h3>
+                    <p>Un servidor físico se divide en varios servidores virtuales, cada uno con sus propios recursos dedicados.</p>
+                </div>
+                <div class="hosting-type">
+                    <h3>Hosting en la Nube</h3>
+                    <p>Utiliza múltiples servidores en una infraestructura en la nube, ofreciendo alta disponibilidad y escalabilidad.</p>
+                </div>
+                <div class="hosting-type">
+                    <h3>Servidores Dedicados</h3>
+                    <p>Un servidor físico completo dedicado exclusivamente a un solo cliente, ofreciendo el máximo control y rendimiento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="beneficios">
+        <div class="container">
+            <h2>Beneficios del Hosting Web</h2>
+            <div class="benefits">
+                <div class="benefit">
+                   
+                    <h3>Alto Rendimiento</h3>
+                    <p>Los proveedores de hosting ofrecen infraestructura optimizada para garantizar tiempos de carga rápidos.</p>
+                </div>
+                <div class="benefit">
+                 
+                    <h3>Seguridad</h3>
+                    <p>Protección contra amenazas cibernéticas con firewalls, certificados SSL y copias de seguridad regulares.</p>
+                </div>
+                <div class="benefit">
+                 
+                    <h3>Escalabilidad</h3>
+                    <p>Capacidad de aumentar o disminuir recursos según las necesidades del sitio web.</p>
+                </div>
+                <div class="benefit">
+                    
+                    <h3>Soporte Técnico</h3>
+                    <p>Asistencia profesional para resolver problemas técnicos y mantener el sitio funcionando correctamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="servicios">
+        <div class="container">
+            <h2>Servicios de Hosting Web de AWS</h2>
+            <div class="content-grid">
+                <div class="card">
+                    <img src="s3.png.webp" alt="Amazon S3" />
+                    <div class="card-content">
+                        <h3>Amazon S3</h3>
+                        <p>Servicio de almacenamiento de objetos que ofrece escalabilidad, disponibilidad de datos, seguridad y rendimiento líderes en la industria.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="EC2.jpeg" alt="Amazon EC2" />
+                    <div class="card-content">
+                        <h3>Amazon EC2</h3>
+                        <p>Servicio web que proporciona capacidad de computación en la nube segura y de tamaño modificable.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="lightsail.webp" alt="AWS Lightsail" />
+                    <div class="card-content">
+                        <h3>AWS Lightsail</h3>
+                        <p>Servicio fácil de usar que ofrece todo lo necesario para crear un sitio web o una aplicación, incluido un plan de precios bajo y predecible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p> Garcés Echeverría Viridiana | Nov 2025</p>
+        </div>
+    </footer>
+</body>
+</html>
